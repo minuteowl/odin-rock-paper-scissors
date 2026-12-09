@@ -14,3 +14,9 @@ function getComputerChoice(){
     return selection;
 }
 console.log(getComputerChoice());
+
+function getHumanChoice(){
+    let humanChoice = prompt("Enter your choice of 'rock', 'paper', or 'scissors' here.");
+    return humanChoice;
+}
+console.log(getHumanChoice());

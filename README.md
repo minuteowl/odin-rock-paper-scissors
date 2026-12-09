@@ -14,20 +14,20 @@ You don’t have to write additional code in the HTML file. This game is played 
 Your game will be played against the computer. You will write a function that randomly returns “rock”, “paper” or “scissors”.
 
 - [x] Create a new function named getComputerChoice.
-- [ ] Write the code so that getComputerChoice will randomly return one of the following string values: “rock”, “paper” or “scissors”.
+- [x] Write the code so that getComputerChoice will randomly return one of the following string values: “rock”, “paper” or “scissors”.
 	Hint: The Math.random method returns a random number that’s greater than or equal to 0 and less than 1. Think about how you can use this to conditionally return one of the multiple choices.
 	Note: Some learners might think that arrays are necessary for this problem, but they aren’t. If you’re unfamiliar with arrays, don’t worry - they’ll be covered later in the curriculum.
-- [ ] Test that your function returns what you expect using console.log or the browser developer tools before advancing to the next step.
+- [x] Test that your function returns what you expect using console.log or the browser developer tools before advancing to the next step.
 
 			 
 ### Step 3: Write the logic to get the human choice
 Your game will be played by a human player. You will write a function that takes the user choice and returns it.
 
-- [ ] Create a new function named getHumanChoice.
-- [ ] Write the code so that getHumanChoice will return one of the valid choices depending on what the user inputs.
+- [x] Create a new function named getHumanChoice.
+- [x] Write the code so that getHumanChoice will return one of the valid choices depending on what the user inputs.
 	Hint: Use the prompt method to get the user’s input.
 	You do not need to handle reprompting if the user enters an invalid input, as that would require things we will teach later. For now, just assume the user will always enter a valid choice.
-- [ ] Test what your function returns by using console.log.
+- [x] Test what your function returns by using console.log.
 
        
 ### Step 4: Declare the players score variables
