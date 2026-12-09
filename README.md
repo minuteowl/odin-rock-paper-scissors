@@ -33,8 +33,8 @@ Your game will be played by a human player. You will write a function that takes
 ### Step 4: Declare the players score variables
 Your game will keep track of the players score. You will write variables to keep track of the players score.
 
-- [ ] Create two new variables named humanScore and computerScore in the global scope.
-- [ ] Initialize those variables with the value of 0.
+- [x] Create two new variables named humanScore and computerScore in the global scope.
+- [x] Initialize those variables with the value of 0.
 
 	
 ### Step 5: Write the logic to play a single round

@@ -1,8 +1,8 @@
 console.log("Hello World");
 
 function getComputerChoice(){
-    let randomNumber = Math.floor(Math.random() * 3) + 1 ; // generate a number between 1 and 3
-    console.log (randomNumber)
+    const randomNumber = Math.floor(Math.random() * 3) + 1 ; // generate a number between 1 and 3
+ // console.log (randomNumber)
     let selection= "";
     if (randomNumber === 1) {
         selection = "rock";
@@ -13,10 +13,17 @@ function getComputerChoice(){
     }
     return selection;
 }
+
 console.log(getComputerChoice());
 
 function getHumanChoice(){
-    let humanChoice = prompt("Enter your choice of 'rock', 'paper', or 'scissors' here.");
+    const humanChoice = prompt("Enter your choice of 'rock', 'paper', or 'scissors' here.");
     return humanChoice;
 }
 console.log(getHumanChoice());
+
+let humanScore = 0;
+let computerScore = 0;
+
+//console.log(humanScore);
+//console.log(computerScore);
