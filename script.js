@@ -31,6 +31,16 @@ let computerScore = 0;
 function playRound(humanChoice, computerChoice){
     humanChoice = humanChoice.toLowerCase();    //makes human choice all lowercase to match computer's choice
     console.log("human choice: " + humanChoice);
+    if (humanChoice === computerChoice) {
+        console.log(`You chose ${humanChoice} and the computer also chose ${computerChoice}, so it's a tie`);
+    } else if (humanChoice === "rock" && computerChoice === "scissors" || humanChoice === "paper" && computerChoice === "rock" || humanChoice === "scissors" && computerChoice === "paper"){
+        console.log(`You won! ${humanChoice} beats ${computerChoice}!`);
+        humanScore++;
+    } else {
+        console.log(`${computerChoice} beats ${humanChoice}. Better luck next round.`)
+        computerScore++;
+    }
+
 }
 
 const humanSelection = getHumanChoice();
