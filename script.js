@@ -20,10 +20,20 @@ function getHumanChoice(){
     const humanChoice = prompt("Enter your choice of 'rock', 'paper', or 'scissors' here.");
     return humanChoice;
 }
-console.log(getHumanChoice());
+// console.log(getHumanChoice());
 
 let humanScore = 0;
 let computerScore = 0;
 
 //console.log(humanScore);
 //console.log(computerScore);
+
+function playRound(humanChoice, computerChoice){
+    humanChoice = humanChoice.toLowerCase();    //makes human choice all lowercase to match computer's choice
+    console.log("human choice: " + humanChoice);
+}
+
+const humanSelection = getHumanChoice();
+const computerSelection = getComputerChoice();
+
+playRound(humanSelection, computerSelection);
